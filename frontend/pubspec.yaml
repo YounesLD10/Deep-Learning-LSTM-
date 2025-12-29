@@ -1,0 +1,46 @@
+name: ollex_crypto_banking
+description: Ollex Crypto & Banking - Financial Trading and Prediction Platform
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  # UI & Navigation
+  cupertino_icons: ^1.0.6
+  go_router: ^13.0.0
+  
+  # State Management
+  provider: ^6.1.1
+  
+  # Firebase
+  firebase_core: ^3.6.0
+  firebase_auth: ^5.3.1
+  
+  # HTTP & WebSocket
+  http: ^1.1.2
+  socket_io_client: ^2.0.3+1
+  
+  # Charts
+  fl_chart: ^0.65.0
+  # Update to a Flutter 3.22+/3.27+ compatible release; older 24.x breaks with new layout callbacks
+  syncfusion_flutter_charts: ^26.1.44
+  
+  # Utils
+  intl: ^0.19.0
+  shared_preferences: ^2.2.2
+  cached_network_image: ^3.3.0
+  flutter_typeahead: ^5.0.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+
