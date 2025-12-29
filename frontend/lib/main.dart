@@ -15,7 +15,7 @@ void main() async {
   // Get these values from Firebase Console > Project Settings > General
   await Firebase.initializeApp(
     options: const FirebaseOptions(
-      apiKey: "AIzaSyDuRiBSpElOtBU8qAh8EbvzIO63Z-sp6M8", // Replace with your Firebase API Key
+      apiKey: "", // Replace with your Firebase API Key
       appId: "1:1050125599804:web:de80e6206fec9b49c5ef39", // Replace with your Firebase App ID
       messagingSenderId: "1050125599804", // Replace with your Sender ID
       projectId: "dl-project-e78ba", // Replace with your Project ID
